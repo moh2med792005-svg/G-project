@@ -1,0 +1,33 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="favGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#4F46E5" />
+            <stop offset="50%" stop-color="#6366F1" />
+            <stop offset="100%" stop-color="#9333EA" />
+        </linearGradient>
+        <linearGradient id="favCircuit" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="100%" stop-color="#A855F7" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background rounded square with vibrant gradient -->
+    <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#favGrad)" />
+    
+    <!-- Briefcase Handle -->
+    <path d="M36 34V24C36 20.6863 38.6863 18 42 18H58C61.3137 18 64 20.6863 64 24V34" stroke="white" stroke-width="5" stroke-linecap="round" fill="none" />
+    
+    <!-- Briefcase Body -->
+    <rect x="18" y="34" width="64" height="48" rx="12" stroke="white" stroke-width="5" fill="none" />
+    
+    <!-- AI Circuit Diamond -->
+    <path d="M33 58L50 45L67 58L50 71L33 58Z" stroke="url(#favCircuit)" stroke-width="3.5" fill="#ffffff" fill-opacity="0.15" />
+    <path d="M50 45V71M33 58H67" stroke="white" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Core AI Glow Nodes -->
+    <circle cx="50" cy="58" r="5.5" fill="#38BDF8" />
+    <circle cx="33" cy="58" r="4" fill="white" />
+    <circle cx="67" cy="58" r="4" fill="white" />
+    <circle cx="50" cy="45" r="4" fill="white" />
+    <circle cx="50" cy="71" r="4" fill="white" />
+</svg>
